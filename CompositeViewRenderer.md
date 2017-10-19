@@ -38,3 +38,25 @@ public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewMode
 }
 ```
 
+4. Create an instance of your RecyclerViewRenderer
+```
+...
+CompositeViewRenderer compositeRenderer = new RecyclerViewRenderer(this);
+...
+```
+5. Determine with which cells it will work
+```
+...
+compositeRenderer.registerRenderer(simpleRenderer);
+compositeRenderer.registerRenderer(simpleRenderer2);
+...
+```
+
+6. Register your `CompositeViewRenderer` in main adapter
+```
+...
+mRecyclerViewAdapter = new RendererRecyclerViewAdapter();
+mRecyclerViewAdapter.registerRenderer(compositeRenderer);
+...
+```
+
