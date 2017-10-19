@@ -22,7 +22,7 @@ public class SimpleModel implements ItemModel {
 }
 ```
 
-## 2. Extend the [RecyclerView.ViewHolder](https://developer.android.com/reference/android/support/v7/widget/RecyclerView.ViewHolder.html) class
+## 2. Extend the [ViewHolder](https://developer.android.com/reference/android/support/v7/widget/RecyclerView.ViewHolder.html) class
 ```
 public class SimpleViewHolder extends RecyclerView.ViewHolder {
 
