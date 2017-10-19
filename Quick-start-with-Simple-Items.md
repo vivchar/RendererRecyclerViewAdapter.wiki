@@ -57,16 +57,12 @@ public class SimpleViewRenderer extends ViewRenderer<SimpleModel, SimpleViewHold
 
 ## 4. Create an instance of your ViewRenderer
 ```
-...
 ViewRenderer simpleRenderer = new SimpleViewRenderer(this);
-...
 ```
 
 ## 5. Register your ViewRenderer in main adapter
 ```
-...
 mRecyclerViewAdapter = new RendererRecyclerViewAdapter();
 mRecyclerViewAdapter.registerRenderer(simpleRenderer);
-...
 ```
 
