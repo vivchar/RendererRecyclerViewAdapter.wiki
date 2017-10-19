@@ -40,7 +40,7 @@ public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewMode
 }
 ```
 
-## How to change default `bindView` method
+## How to change the default bindView method
 override the `bindView` method
 ```
 public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewModel, RecyclerViewHolder> {
