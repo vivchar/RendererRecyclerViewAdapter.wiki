@@ -1,2 +1,2 @@
 # Composite Items
-[quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/CompositeViewRenderer)
+[Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/CompositeViewRenderer)
