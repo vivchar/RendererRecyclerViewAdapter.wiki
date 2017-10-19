@@ -12,7 +12,7 @@ public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewMode
 }
 ```
 
-## How to set extended RecyclerViewAdapter
+## How to set an extended [RendererRecyclerViewAdapter](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/RendererRecyclerViewAdapter.java)
 override the `createAdapter()` method:
 ```
 public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewModel, RecyclerViewHolder> {
