@@ -1,4 +1,3 @@
-Here is only recomendations:
 1. Create the `BaseItemModel` interface:
 ```
 public interface BaseItemModel extends ItemModel {
