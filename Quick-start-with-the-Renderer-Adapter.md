@@ -33,7 +33,7 @@ public class SomeActivity extends AppCompatActivity {
 }
 ```
 
-## 4. Set a data to the Adapter
+## 4. Set a data to the Renderer Adapter
 ```
 public class SomeActivity extends AppCompatActivity {
 
