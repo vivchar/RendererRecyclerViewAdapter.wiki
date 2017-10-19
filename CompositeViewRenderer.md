@@ -12,7 +12,7 @@ public class RecyclerViewModel extends DefaultCompositeItemModel {
 }
 ```
 
-2. Extend the [CompositeViewHolder](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeViewHolder.java)
+2. Extend the [CompositeViewHolder](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeViewHolder.java) class
 ```
 public class RecyclerViewHolder extends CompositeViewHolder {
 
@@ -23,7 +23,7 @@ public class RecyclerViewHolder extends CompositeViewHolder {
 }
 ```
 
-3. Implement the [CompositeViewRenderer](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeViewRenderer.java)
+3. Implement the [CompositeViewRenderer](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeViewRenderer.java) class
 ```
 public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewModel, RecyclerViewHolder> {
 
