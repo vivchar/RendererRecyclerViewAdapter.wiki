@@ -1,3 +1,6 @@
+# Adapter
+[Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-the-Renderer-Adapter)
+
 # Simple Items
 [TODO](https://github.com/vivchar/RendererRecyclerViewAdapter/tree/master/example/src/main/java/com/github/vivchar/example/pages/github/items/category)
 
