@@ -1,4 +1,5 @@
-* To set your LayoutManager override the `createLayoutManager()` method:
+## How to change a [LayoutManager](https://developer.android.com/reference/android/support/v7/widget/RecyclerView.LayoutManager.html) 
+override the `createLayoutManager()` method:
 ```
 public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewModel, RecyclerViewHolder> {
 
@@ -11,7 +12,8 @@ public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewMode
 }
 ```
 
-* To set your RecyclerViewAdapter override the `createAdapter()` method:
+## How to set extended RecyclerViewAdapter
+override the `createAdapter()` method:
 ```
 public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewModel, RecyclerViewHolder> {
 
@@ -24,8 +26,8 @@ public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewMode
 }
 ```
 
-
-* To add any [ItemDecoration](https://developer.android.com/reference/android/support/v7/widget/RecyclerView.ItemDecoration.html) override the `createItemDecorations()` method:
+## How to add any [ItemDecoration](https://developer.android.com/reference/android/support/v7/widget/RecyclerView.ItemDecoration.html)
+override the `createItemDecorations()` method:
 ```
 public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewModel, RecyclerViewHolder> {
 
@@ -34,6 +36,22 @@ public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewMode
 	@Override
 	protected List<? extends RecyclerView.ItemDecoration> createItemDecorations() {
 		return Collections.singletonList(new AnyItemDecoration());
+	}
+}
+```
+
+## How to change default `bindView` method
+override the `bindView` method
+```
+public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewModel, RecyclerViewHolder> {
+
+        ...
+
+	@Override
+	public void bindView(RecyclerViewModel model, RecyclerViewHolder holder) {
+		...
+
+                holder.adapter.setItems(model.getItems(), new AnyDiffCallback());
 	}
 }
 ```
