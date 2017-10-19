@@ -1,6 +1,6 @@
 To create a Simple Item item you should:
 
-1. Implement the [ItemModel](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/ItemModel.java) interface
+## 1. Implement the [ItemModel](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/ItemModel.java) interface
 ```
 public class SimpleModel implements ItemModel {
 
@@ -22,7 +22,7 @@ public class SimpleModel implements ItemModel {
 }
 ```
 
-2. Extend the [RecyclerView.ViewHolder](https://developer.android.com/reference/android/support/v7/widget/RecyclerView.ViewHolder.html) class
+## 2. Extend the [RecyclerView.ViewHolder](https://developer.android.com/reference/android/support/v7/widget/RecyclerView.ViewHolder.html) class
 ```
 public class SimpleViewHolder extends RecyclerView.ViewHolder {
 
@@ -35,7 +35,7 @@ public class SimpleViewHolder extends RecyclerView.ViewHolder {
 }
 ```
 
-3. Extend the [ViewRenderer](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/ViewRenderer.java) class
+## 3. Extend the [ViewRenderer](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/ViewRenderer.java) class
 ```
 public class SimpleViewRenderer extends ViewRenderer<SimpleModel, SimpleViewHolder> {
 
@@ -55,14 +55,14 @@ public class SimpleViewRenderer extends ViewRenderer<SimpleModel, SimpleViewHold
 }
 ```
 
-4. Create an instance of your `ViewRenderer`
+## 4. Create an instance of your `ViewRenderer`
 ```
 ...
 ViewRenderer simpleRenderer = new SimpleViewRenderer(this);
 ...
 ```
 
-5. Register your `ViewRenderer` in main adapter
+## 5. Register your `ViewRenderer` in main adapter
 ```
 ...
 mRecyclerViewAdapter = new RendererRecyclerViewAdapter();
