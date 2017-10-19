@@ -49,6 +49,7 @@ public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewMode
 
 	@Override
 	public void bindView(RecyclerViewModel model, RecyclerViewHolder holder) {
+
 		...
 
                 holder.adapter.setItems(model.getItems(), new AnyDiffCallback());
