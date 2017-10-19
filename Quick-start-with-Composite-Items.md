@@ -1,6 +1,6 @@
 To create a nested RecyclerView item you should:
 
-## 1. Use [DefaultCompositeModel](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/DefaultCompositeItemModel.java) or extend [CompositeItemModel](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeItemModel.java)
+## 1. Use the [DefaultCompositeModel](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/DefaultCompositeItemModel.java) or the [CompositeItemModel](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeItemModel.java)
 ```
 public class RecyclerViewModel extends DefaultCompositeItemModel {
 
