@@ -1,6 +1,6 @@
 To use the RendereRecyclerViewAdapter you should:
 
-1. Initialize the [RendererRecyclerViewAdapter](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/RendererRecyclerViewAdapter.java)
+## 1. Initialize the [RendererRecyclerViewAdapter](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/RendererRecyclerViewAdapter.java)
 ```
 public class SomeActivity extends AppCompatActivity {
 
@@ -16,9 +16,9 @@ public class SomeActivity extends AppCompatActivity {
 	}
 }
 ```
-2. Create a [ViewRenderer](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Simple-Items) or a [CompositeViewRenderer](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Composite-Items)
+## 2. Create a [ViewRenderer](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Simple-Items) or a [CompositeViewRenderer](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Composite-Items)
 
-3. Register your ViewRenderer
+## 3. Register your ViewRenderer
 ```
 public class SomeActivity extends AppCompatActivity {
 
@@ -33,7 +33,7 @@ public class SomeActivity extends AppCompatActivity {
 }
 ```
 
-4. Set a data to the Adapter
+## 4. Set a data to the Adapter
 ```
 public class SomeActivity extends AppCompatActivity {
 
