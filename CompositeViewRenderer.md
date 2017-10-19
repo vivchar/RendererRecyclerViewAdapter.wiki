@@ -38,13 +38,13 @@ public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewMode
 }
 ```
 
-4. Create an instance of your RecyclerViewRenderer
+4. Create an instance of your `RecyclerViewRenderer`
 ```
 ...
 CompositeViewRenderer compositeRenderer = new RecyclerViewRenderer(this);
 ...
 ```
-5. Determine with which cells it will work
+5. Determine which cells it will support
 ```
 ...
 compositeRenderer.registerRenderer(simpleRenderer);
