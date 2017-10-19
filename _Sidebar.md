@@ -6,5 +6,5 @@
 
 [Customization](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Customization-of-Composite-Items)
 
-# DiffUtil
+# DiffUtil Support
 [Recomendations](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/DiffUtil-support)
