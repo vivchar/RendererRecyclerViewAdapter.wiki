@@ -39,7 +39,7 @@ public class SimpleViewHolder extends RecyclerView.ViewHolder {
 ```
 public class SimpleViewRenderer extends ViewRenderer<SimpleModel, SimpleViewHolder> {
 
-	public CategoryViewRenderer(final int type, final Context context) {
+	public CategoryViewRenderer(int type, Context context) {
 		super(type, context);
 	}
 
