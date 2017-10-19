@@ -1,6 +1,6 @@
 To create a nested RecyclerView item you should:
 
-1. Use the [DefaultCompositeItemModel](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/DefaultCompositeItemModel.java) class or to extend the [CompositeItemModel](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeItemModel.java) class
+## 1. Use the [DefaultCompositeItemModel](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/DefaultCompositeItemModel.java) class or to extend the [CompositeItemModel](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeItemModel.java) class
 ```
 public class RecyclerViewModel extends DefaultCompositeItemModel {
 
@@ -12,7 +12,7 @@ public class RecyclerViewModel extends DefaultCompositeItemModel {
 }
 ```
 
-2. Extend the [CompositeViewHolder](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeViewHolder.java) class
+## 2. Extend the [CompositeViewHolder](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeViewHolder.java) class
 ```
 public class RecyclerViewHolder extends CompositeViewHolder {
 
@@ -23,7 +23,7 @@ public class RecyclerViewHolder extends CompositeViewHolder {
 }
 ```
 
-3. Implement the [CompositeViewRenderer](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeViewRenderer.java) class
+## 3. Implement the [CompositeViewRenderer](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeViewRenderer.java) class
 ```
 public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewModel, RecyclerViewHolder> {
 
@@ -38,25 +38,19 @@ public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewMode
 }
 ```
 
-4. Create an instance of your `RecyclerViewRenderer`
+## 4. Create an instance of your RecyclerViewRenderer
 ```
-...
 CompositeViewRenderer compositeRenderer = new RecyclerViewRenderer(this);
-...
 ```
-5. Determine which cells it will support
+## 5. Determine which cells it will support
 ```
-...
 compositeRenderer.registerRenderer(simpleRenderer);
 compositeRenderer.registerRenderer(simpleRenderer2);
-...
 ```
 
-6. Register your `CompositeViewRenderer` in main adapter
+## 6. Register your CompositeViewRenderer in main adapter
 ```
-...
 mRecyclerViewAdapter = new RendererRecyclerViewAdapter();
 mRecyclerViewAdapter.registerRenderer(compositeRenderer);
-...
 ```
 
