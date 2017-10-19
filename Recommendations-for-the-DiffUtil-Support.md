@@ -1,11 +1,11 @@
-1. Create the `BaseItemModel` interface:
+## 1. Create the BaseItemModel interface:
 ```
 public interface BaseItemModel extends ItemModel {
         int getID();
         boolean equals(Object o);
 }
 ```
-2. Replace the interface for all your models:
+## 2. Replace the interface for all your models:
 ```
 public class SimpleModel implements BaseItemModel {
 
@@ -22,7 +22,7 @@ public class SimpleModel implements BaseItemModel {
         }
 }
 ```
-3. Implement the `DiffCallback` class:
+## 3. Implement the DiffCallback class:
 ```
 public class DiffCallback extends RendererRecyclerViewAdapter.DiffCallback<BaseItemModel>() {
         
@@ -37,11 +37,7 @@ public class DiffCallback extends RendererRecyclerViewAdapter.DiffCallback<BaseI
         }
 }
 ```
-
-4. Add the second argument to the `setItems` method:
+## 4. Add the second argument to the setItems method
 ```
-...
 mRecyclerViewAdapter.setItems(list, new DiffCallback());
-...
-
 ```
