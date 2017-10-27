@@ -22,3 +22,4 @@
 
 # View State [BETA]
 [Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeViewState.java)
+[Issues](https://github.com/vivchar/RendererRecyclerViewAdapter/labels/view%20state)
