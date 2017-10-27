@@ -39,5 +39,5 @@ public class MyDiffCallback extends DiffCallback<BaseItemModel>() {
 ```
 ## 4. Add the second argument to the setItems method
 ```
-mRecyclerViewAdapter.setDiffCallback(new DiffCallback());
+mRecyclerViewAdapter.setDiffCallback(new MyDiffCallback());
 ```
