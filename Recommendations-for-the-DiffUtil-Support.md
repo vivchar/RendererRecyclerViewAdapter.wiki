@@ -24,7 +24,7 @@ public class SimpleModel implements BaseItemModel {
 ```
 ## 3. Implement the DiffCallback class:
 ```
-public class DiffCallback extends RendererRecyclerViewAdapter.DiffCallback<BaseItemModel>() {
+public class MyDiffCallback extends DiffCallback<BaseItemModel>() {
         
         @Override
         public boolean areItemsTheSame(BaseItemModel oldItem, BaseItemModel newItem) {
