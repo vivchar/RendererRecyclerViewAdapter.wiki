@@ -39,5 +39,5 @@ public class DiffCallback extends RendererRecyclerViewAdapter.DiffCallback<BaseI
 ```
 ## 4. Add the second argument to the setItems method
 ```
-mRecyclerViewAdapter.setItems(list, new DiffCallback());
+mRecyclerViewAdapter.setDiffCallback(new DiffCallback());
 ```
