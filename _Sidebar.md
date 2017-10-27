@@ -16,6 +16,7 @@
 [Example](https://github.com/vivchar/RendererRecyclerViewAdapter/tree/master/example/src/main/java/com/github/vivchar/example/pages/github/items/list)
 
 # DiffUtil Support
+[Default Implementation](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/DefaultDiffCallback.java)
 [Recomendations](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Recommendations-for-the-DiffUtil-Support)
 
 # View State [BETA]
