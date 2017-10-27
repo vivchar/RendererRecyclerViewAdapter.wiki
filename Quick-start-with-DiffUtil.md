@@ -4,7 +4,7 @@
 mRendererRecyclerViewAdapter.enableDiffUtil();
 ```
 
-## 2. Implement the Equals method and the HashCode method in all your models
+## 2. Override Equals and HashCode methods in all your models
 ```
 public class SimpleModel implements ItemModel {
         ...
