@@ -7,7 +7,7 @@ To add the LoadMore support:
     ...
 ```
 
-## 2. Create a EndlessScrollListener or use any other
+## 2. Create an EndlessScrollListener or use any other
 for example: https://stackoverflow.com/a/29893272/4894238
 
 ## 3. Add call of the showLoadMore method
