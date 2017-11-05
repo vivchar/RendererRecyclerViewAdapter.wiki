@@ -27,7 +27,7 @@
 
 [Issues](https://github.com/vivchar/RendererRecyclerViewAdapter/labels/view%20state)
 
-# Load More
-[Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-LoadMore)
+# Load More Indicator
+[Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Load-More-Indicator)
 
 [Customization](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Customization-of-Load-More-Indicator)
