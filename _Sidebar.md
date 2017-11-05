@@ -25,7 +25,7 @@
 # View States [BETA]
 [Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeViewState.java)
 
-[Issues](https://github.com/vivchar/RendererRecyclerViewAdapter/labels/view%20state)
+[Recomendations](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Recommendations-for-the-View-States)
 
 # Load More Indicator
 [Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Load-More-Indicator)
