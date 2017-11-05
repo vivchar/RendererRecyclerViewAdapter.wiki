@@ -38,4 +38,17 @@ public class CustomLoadMoreViewRenderer extends LoadMoreViewRenderer<CustomLoadM
         ...
         holder.yourDataTextView.setText(model.getYourData());
     }
+}
+```
+
+## 4. Replace a old LoadMoreViewRenderer to new
+```
+    //mRecyclerViewAdapter.registerRenderer(new LoadMoreViewRenderer(...));
+    mRecyclerViewAdapter.registerRenderer(new CustomLoadMoreViewRenderer(...));
+```
+## 5. Set new CustomLoadMoreModel to your adapter before using
+```
+   ...
+   mRecyclerViewAdapter.setLoadMoreModel(new CustomLoadMoreModel(...))
+   ...
 ```
