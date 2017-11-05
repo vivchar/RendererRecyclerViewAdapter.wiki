@@ -3,7 +3,7 @@ To add the LoadMore support:
 ## 1. Register the LoadMoreViewRenderer in your adapter
 ```
     ...
-    mRecyclerViewAdapter.registerRenderer(new LoadMoreViewRenderer(R.layout.item_load_more, this));
+    mRecyclerViewAdapter.registerRenderer(new LoadMoreViewRenderer(R.layout.your_load_more_layout, this));
     ...
 ```
 
