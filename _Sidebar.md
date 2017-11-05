@@ -29,3 +29,5 @@
 
 # Load More
 [Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-LoadMore)
+
+[Customization](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Customization-of-Load-More-Indicator)
