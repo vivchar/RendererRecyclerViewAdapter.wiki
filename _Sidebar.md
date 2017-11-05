@@ -20,12 +20,12 @@
 
 [Default implementation](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/DefaultDiffCallback.java)
 
-[Recomendations](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Recommendations-for-the-DiffUtil-Support)
+[Recommendations](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Recommendations-for-the-DiffUtil-Support)
 
 # View States [BETA]
 [Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeViewState.java)
 
-[Recomendations](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Recommendations-for-the-View-States)
+[Recommendations](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Recommendations-for-the-View-States)
 
 # Load More Indicator
 [Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Load-More-Indicator)
