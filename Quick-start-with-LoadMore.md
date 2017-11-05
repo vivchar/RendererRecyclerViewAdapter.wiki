@@ -20,7 +20,7 @@ for example: https://stackoverflow.com/a/29893272/4894238
       }
    });
 ```
-## 4. When a response will be received just call the setItems method
+## 4. When a response will be received just call the setItems
 The Load More Indicator will be hidden automatically
 ```
     ...
