@@ -65,4 +65,11 @@ ViewRenderer simpleRenderer = new SimpleViewRenderer(this);
 mRecyclerViewAdapter = new RendererRecyclerViewAdapter();
 mRecyclerViewAdapter.registerRenderer(simpleRenderer);
 ```
+Also you can register other your items:
+```
+mRecyclerViewAdapter.registerRenderer(simpleRenderer);
+mRecyclerViewAdapter.registerRenderer(simpleRenderer2);
+mRecyclerViewAdapter.registerRenderer(simpleRenderer3);
+...
+```
 
