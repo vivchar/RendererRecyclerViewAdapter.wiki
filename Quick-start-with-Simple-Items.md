@@ -1,4 +1,6 @@
-I recommend trying [ViewBinder](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-View-Binder) instead of ViewRenderer
+I recommend trying [ViewBinder](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-View-Binder) instead of ViewRenderer.
+
+
 
 To create a Simple Item item you should:
 
