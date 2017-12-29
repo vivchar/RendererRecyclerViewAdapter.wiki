@@ -33,3 +33,5 @@
 [Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Load-More-Indicator)
 
 [Customization](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Customization-of-Load-More-Indicator)
+
+[Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/example/src/main/java/com/github/vivchar/example/pages/simple/LoadMoreFragment.java)
