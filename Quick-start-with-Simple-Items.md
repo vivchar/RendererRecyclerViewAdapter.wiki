@@ -1,24 +1,9 @@
 To create a Simple Item item you should:
 
-## 1. Implement the [ItemModel](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/ItemModel.java) interface
+## 1. Implement the [ViewModel](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/ViewModel.java) interface
 ```
 public class SimpleModel implements ItemModel {
 
-	public static final int TYPE = 12376;
-	private String mName;
-
-	public CategoryModel(String name) {
-		mName = name;
-	}
-
-	@Override
-	public int getType() {
-		return TYPE;
-	}
-
-	public String getName() {
-		return mName;
-	}
 }
 ```
 
