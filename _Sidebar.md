@@ -13,7 +13,7 @@
 
 [Customization](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Customization-of-Composite-Items)
 
-[Example](https://github.com/vivchar/RendererRecyclerViewAdapter/tree/master/example/src/main/java/com/github/vivchar/example/pages/github/items/list)
+[Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/example/src/main/java/com/github/vivchar/example/pages/simple/CompositeViewRendererFragment.java)
 
 # DiffUtil Support
 [Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-DiffUtil)
