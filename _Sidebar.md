@@ -24,8 +24,8 @@
 
 [Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/example/src/main/java/com/github/vivchar/example/pages/simple/DiffUtilFragment.java)
 
-# View States [BETA]
-[Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/CompositeViewState.java)
+# View States
+[Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/example/src/main/java/com/github/vivchar/example/pages/simple/ViewStateFragment.java)
 
 [Recommendations](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Recommendations-for-the-View-States)
 
