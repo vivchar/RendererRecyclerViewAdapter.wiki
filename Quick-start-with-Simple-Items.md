@@ -24,7 +24,7 @@ public class SimpleViewHolder extends ViewHolder {
 ```
 public class SimpleViewRenderer extends ViewRenderer<SimpleModel, SimpleViewHolder> {
 
-	public CategoryViewRenderer(int type, Context context) {
+	public CategoryViewRenderer(Class<RectViewModel> type, Context context) {
 		super(type, context);
 	}
 
