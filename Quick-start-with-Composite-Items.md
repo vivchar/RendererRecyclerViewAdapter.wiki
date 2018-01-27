@@ -69,16 +69,14 @@
     adapter.registerRenderer(getParentItemViewBinder().registerRenderer(getChildItemViewBinder));
     adapter.setItems(getParentItems());
 
-## Old way using `CompositeViewRenderer`:
+## The Old way using `CompositeViewRenderer`:
 
 **Step 1:** Use the `DefaultCompositeModel` or the `CompositeItemModel`
 
     public class RecyclerViewModel extends DefaultCompositeItemModel {
 
-        public static final int TYPE = 654323;
-
         public RecyclerViewModel(List<ItemModel> items) {
-            super(TYPE, items);
+            super(items);
         }
     }
 
@@ -97,7 +95,7 @@
     public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewModel, RecyclerViewHolder> {
 
         public RecyclerViewRenderer(Context context) {
-            super(RecyclerViewModel.TYPE, context);
+            super(RecyclerViewModel.class, context);
         }
 
         @Override
