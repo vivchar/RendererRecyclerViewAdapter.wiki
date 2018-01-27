@@ -1,44 +1,41 @@
-To create a Simple Item item you should:
-
-## 1. Implement the [ViewModel](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/rendererrecyclerviewadapter/src/main/java/com/github/vivchar/rendererrecyclerviewadapter/ViewModel.java) interface
-```
-public class SimpleModel implements ItemModel {
-    //your methods
+**Step 1:** Add `ViewModel` interface to your model class
+```java
+public class YourModel implements ViewModel {
+    String getTitle() {...} //your method
+    int getTitleColor() {...} //your method
+    String getImageBitmap() {...} //your method
 }
 ```
 
-## 2. Create your xml item layout
+**Step 2:** Create your `you_model_layout.xml`
 ```xml
 <LinearLayout ... >
 	<TextView android:id = "@+id/title" ... />
-	<Button android:id="@+id/button" ... />
-        //...
+	<ImageView android:id = "@+id/image" ... />
+	<Button android:id = "@+id/button" ... />
+	<CustomView android:id = "@+id/custom" ... />
 </LinearLayout>
 ```
 
-## 3. Initialize Adapter and register the ViewBinder
+**Step 3:** Create your `ViewBinder`
+```java
+private ViewRenderer getYourViewBinder() {
+    return new ViewBinder<>(
+        R.layout.you_model_layout,
+        YourModel.class,
+        (model, finder, payloads) -> finder
+                .setText(R.id.title, model.getTitle())
+                .setTextColor(R.id.text, model.getTitleColor())
+                .setImageBitmap(R.id.image, model.getImageBitmap())
+                .setOnClickListener(R.id.button, new OnClickListener() {...})
+                .find(R.id.custom, new ViewProvider<CustomView>() {...})
+        );
+}
 ```
+
+## 3. Initialize Adapter and register the ViewBinder
+```java
 mRecyclerViewAdapter = new RendererRecyclerViewAdapter(getContext());
-
-mRecyclerViewAdapter.registerRenderer(new ViewBinder<>(
-	R.layout.item_layout,
-	SomeModel.class,
-	(model, finder, payloads) -> finder
-		.find(R.id.custom_view, (ViewProvider<CustomView>) customView -> { ... })
-		.setOnClickListener(R.id.button, v -> { ... })
-                .setText(R.id.textView, model.getText())
-                .setTextColor(R.id.textView, model.getColor())
-                .setImageBitmap(R.id.image, model.getBitmap())
-));
-mRecyclerViewAdapter.registerRenderer(...); /* you can use several types of cells */
-
-/* regular code
-mRecyclerView = (RecyclerView) findViewById(R.id.recycler_view);
-mRecyclerView.setLayoutManager(new LinearLayoutManager(this));
-mRecyclerView.setAdapter(mRecyclerViewAdapter);
-
-mRecyclerViewAdapter.setItems(getItems());
-mRecyclerViewAdapter.notifyDataSetChanged();
-...
-*/
+mRecyclerViewAdapter.registerRenderer(getYourViewBinder());
+/* regular code */
 ```
