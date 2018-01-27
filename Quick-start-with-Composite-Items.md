@@ -47,7 +47,7 @@
         );
     }
 
-NOTE: If you need Custom `LayoutManager` then you should extend `CompositeViewBinder` and override `createLayoutManager` method.
+**NOTE:** If you need Custom `LayoutManager` then you should extend `CompositeViewBinder` and override `createLayoutManager` method.
 
 **Step 6:** Generate your items:
 
@@ -68,3 +68,54 @@ NOTE: If you need Custom `LayoutManager` then you should extend `CompositeViewBi
     RendererRecyclerViewAdapter adapter = new RendererRecyclerViewAdapter(getContext());
     adapter.registerRenderer(getParentItemViewBinder().registerRenderer(getChildItemViewBinder));
     adapter.setItems(getParentItems());
+
+# Old way using `CompositeViewRenderer`:
+
+**Step 1:** Use the `DefaultCompositeModel` or the `CompositeItemModel`
+
+    public class RecyclerViewModel extends DefaultCompositeItemModel {
+
+	public static final int TYPE = 654323;
+
+	public RecyclerViewModel(List<ItemModel> items) {
+		super(TYPE, items);
+	}
+    }
+
+**Step 2:** Extend the `CompositeViewHolder` class
+
+    public class RecyclerViewHolder extends CompositeViewHolder {
+
+	public RecyclerViewHolder(View view) {
+		super(view);
+		recyclerView = (RecyclerView) view.findViewById(R.id.recycler_view);
+	}
+    }
+
+**Step 3:** Implement the `CompositeViewRenderer` class
+
+    public class RecyclerViewRenderer extends CompositeViewRenderer<RecyclerViewModel, RecyclerViewHolder> {
+
+	public RecyclerViewRenderer(Context context) {
+		super(RecyclerViewModel.TYPE, context);
+	}
+
+	@Override
+	public RecyclerViewHolder createCompositeViewHolder(ViewGroup parent) {
+		return new RecyclerViewHolder(inflate(R.layout.item_recycler_view, parent));
+	}
+    }
+
+**Step 4:** Create an instance of your `RecyclerViewRenderer`
+
+    CompositeViewRenderer compositeRenderer = new RecyclerViewRenderer(this);
+
+**Step 5:** Determine which cells it will support
+
+    compositeRenderer.registerRenderer(simpleRenderer);
+    compositeRenderer.registerRenderer(simpleRenderer2);
+
+**Step 6:** Register your `CompositeViewRenderer` in main adapter
+
+    mRecyclerViewAdapter = new RendererRecyclerViewAdapter();
+    mRecyclerViewAdapter.registerRenderer(compositeRenderer);
