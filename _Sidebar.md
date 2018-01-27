@@ -1,8 +1,3 @@
-# Renderer Adapter
-[Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-the-Renderer-Adapter)
-
-[Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/example/src/main/java/com/github/vivchar/example/pages/simple/ViewRendererFragment.java)
-
 # Simple Items
 [Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-View-Binder)
 
