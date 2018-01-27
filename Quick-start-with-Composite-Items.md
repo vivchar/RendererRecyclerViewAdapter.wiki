@@ -47,7 +47,7 @@
         );
     }
 
-**NOTE:** If you need Custom `LayoutManager` then you should extend `CompositeViewBinder` and override `createLayoutManager` method.
+**NOTE:** If you need Custom `LayoutManager` then you should extend `CompositeViewBinder` and override `createLayoutManager` method. See the [Customization](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Customization-of-Composite-Items) page.
 
 **Step 6:** Generate your items:
 
