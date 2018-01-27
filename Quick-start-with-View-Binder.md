@@ -24,17 +24,21 @@ mRecyclerViewAdapter.registerRenderer(new ViewBinder<>(
 	SomeModel.class,
 	getContext(),
 	(model, finder, payloads) -> finder
-		.find(R.id.title, (ViewProvider<TextView>) textView -> { ... })
+		.find(R.id.custom_view, (ViewProvider<CustomView>) customView -> { ... })
 		.setOnClickListener(R.id.button, v -> { ... })
+                .setText(R.id.textView, model.getText())
+                .setTextColor(R.id.textView, model.getColor())
+                .setImageBitmap(R.id.image, model.getBitmap())
 ));
 mRecyclerViewAdapter.registerRenderer(...); /* you can use several types of cells */
 
+/* regular code
 mRecyclerView = (RecyclerView) findViewById(R.id.recycler_view);
 mRecyclerView.setLayoutManager(new LinearLayoutManager(this));
 mRecyclerView.setAdapter(mRecyclerViewAdapter);
 
 mRecyclerViewAdapter.setItems(getItems());
 mRecyclerViewAdapter.notifyDataSetChanged();
-
-//...
+...
+*/
 ```
