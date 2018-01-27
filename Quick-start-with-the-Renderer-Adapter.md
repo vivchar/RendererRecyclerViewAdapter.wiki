@@ -10,7 +10,7 @@ public class SomeActivity extends AppCompatActivity {
 	protected void onCreate(Bundle savedInstanceState) {
                 ...
 
-		mRecyclerViewAdapter = new RendererRecyclerViewAdapter();
+		mRecyclerViewAdapter = new RendererRecyclerViewAdapter(getContext());
 
                 ...
 	}
