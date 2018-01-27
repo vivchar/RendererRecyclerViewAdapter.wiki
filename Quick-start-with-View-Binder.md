@@ -21,8 +21,8 @@ public class YourModel implements ViewModel {
 ```java
 private ViewRenderer getYourViewBinder() {
     return new ViewBinder<>(
-        R.layout.you_model_layout,
-        YourModel.class,
+        R.layout.you_model_layout, //your item layout
+        YourModel.class, //your model class
         (model, finder, payloads) -> finder
                 .setText(R.id.title, model.getTitle())
                 .setTextColor(R.id.text, model.getTitleColor())
@@ -33,7 +33,7 @@ private ViewRenderer getYourViewBinder() {
 }
 ```
 
-## 3. Initialize Adapter and register the ViewBinder
+## 3. Initialize `RendererRecyclerViewAdapter` and register your `ViewBinder`
 ```java
 mRecyclerViewAdapter = new RendererRecyclerViewAdapter(getContext());
 mRecyclerViewAdapter.registerRenderer(getYourViewBinder());
