@@ -3,7 +3,9 @@
 public class YourModel implements ViewModel {
     String getTitle() {...} //your method
     int getTitleColor() {...} //your method
-    String getImageBitmap() {...} //your method
+    Bitmap getImage() {...} //your method
+    boolean isImageVisible() {...} //your method
+    boolean isChecked() {...} //your method
 }
 ```
 
@@ -13,6 +15,7 @@ public class YourModel implements ViewModel {
 	<TextView android:id = "@+id/title" ... />
 	<ImageView android:id = "@+id/image" ... />
 	<Button android:id = "@+id/button" ... />
+	<CheckBox android:id = "@+id/check" ... />
 	<CustomView android:id = "@+id/custom" ... />
 </LinearLayout>
 ```
@@ -26,8 +29,10 @@ private ViewRenderer getYourViewBinder() {
         (model, finder, payloads) -> finder
                 .setText(R.id.title, model.getTitle())
                 .setTextColor(R.id.text, model.getTitleColor())
-                .setImageBitmap(R.id.image, model.getImageBitmap())
+                .setImageBitmap(R.id.image, model.getImage())
+                .setVisible(R.id.image, model.isImageVisible())
                 .setOnClickListener(R.id.button, new OnClickListener() {...})
+                .setChecked(R.id.check, model.isChecked())
                 .find(R.id.custom, new ViewProvider<CustomView>() {...})
         );
 }
