@@ -37,5 +37,5 @@ private ViewRenderer getYourViewBinder() {
 ```java
 mRecyclerViewAdapter = new RendererRecyclerViewAdapter(getContext());
 mRecyclerViewAdapter.registerRenderer(getYourViewBinder());
-/* regular code */
+//regular code
 ```
