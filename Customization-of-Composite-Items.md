@@ -1,5 +1,5 @@
 ## Custom LayoutManager
-To change `LayoutManager` extend `CompositeViewBinder` and `override the `createLayoutManager()` method:
+To change `LayoutManager` extend `CompositeViewBinder` and override the `createLayoutManager()` method:
 ```java
 public class YourCompositeViewBinder extends CompositeViewBinder<YourCompositeModel> {
     //...
