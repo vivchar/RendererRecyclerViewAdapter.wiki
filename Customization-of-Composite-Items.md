@@ -11,7 +11,7 @@ public class YourCompositeViewBinder extends CompositeViewBinder<YourCompositeMo
 ```
 
 ## Custom Adapter
-To set custom `RendererRecyclerViewAdapter` extend `CompositeViewBinder` and override `createAdapter` method:
+To set custom `RendererRecyclerViewAdapter` extend `CompositeViewBinder` and override `createAdapter()` method:
 ```java
 public class YourCompositeViewBinder extends CompositeViewBinder<YourCompositeModel> {
     //...
