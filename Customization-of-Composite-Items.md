@@ -21,7 +21,7 @@ public class YourCompositeViewBinder extends CompositeViewBinder<YourCompositeMo
 ```
 
 **To add any `ItemDecoration` extend `CompositeViewBinder` and override `createItemDecorations()` method:**
-```
+```java
 public class YourCompositeViewBinder extends CompositeViewBinder<YourCompositeModel> {
     //...
     @Override
