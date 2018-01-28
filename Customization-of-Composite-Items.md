@@ -33,3 +33,10 @@ public class YourCompositeViewBinder extends CompositeViewBinder<YourCompositeMo
     }
 }
 ```
+OR use a special constructor:
+```java
+new CompositeViewBinder(R.layout.composite_item,
+	                R.id.nested_recycler_view_id,
+                        YourCompositeModel.class,
+                        Collections.singletonList(new AnyItemDecoration()));
+```
