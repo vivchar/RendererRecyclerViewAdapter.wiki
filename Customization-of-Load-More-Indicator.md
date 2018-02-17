@@ -3,7 +3,6 @@
 public class CustomLoadMoreModel extends LoadMoreItemModel {
 
 	public CustomLoadMoreModel (String yourData) {
-		//...
 		mYourData = yourData;
 	}
     
@@ -27,11 +26,9 @@ public class CustomLoadMoreViewHolder extends LoadMoreViewHolder {
 **Step 3:** Extend the LoadMoreViewRenderer or create new one
 ```java
 public class CustomLoadMoreViewRenderer extends LoadMoreViewRenderer<CustomLoadMoreItemModel, CustomLoadMoreViewHolder> {
-	//...
 
 	@Override
 	public void bindView(@NonNull final CustomLoadMoreItemModel model, @NonNull final CustomLoadMoreViewHolder holder) {
-		//...
 		holder.yourDataTextView.setText(model.getYourData());
 	}
 }
