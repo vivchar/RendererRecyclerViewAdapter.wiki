@@ -1,4 +1,4 @@
-**Step 1:** Add the `getID()` method to your model:
+**Step 1:** Add `getID()` method to your model:
 ```java
 public class EditViewModel implements ViewModel {
 
@@ -44,29 +44,19 @@ public class EditViewStateProvider implements ViewStateProvider<EditViewModel, V
 
 **Step 4:** Create `ViewBinder` for your `ViewModel`:
 ```java
-public class EditViewBinder extends ViewBinder<EditViewModel> {
-
-	public EditViewBinder() {
-		this(
-				R.layout.your_edit_text_item_layout,
-				EditViewModel.class,
-				(Binder<EditViewModel>) (model, finder, payloads) -> {
-					/* your binding */
-				},
-				new EditViewStateProvider()
-		);
-	}
-
-	public EditViewBinder(final int layoutID,
-	                      @NonNull final Class<EditViewModel> type,
-	                      @NonNull final Binder<EditViewModel> binder,
-	                      @Nullable final ViewStateProvider<EditViewModel, ViewHolder> viewStateProvider) {
-		super(layoutID, type, binder, viewStateProvider);
-	}
+public ViewBinder getEditViewBinder() {
+	return new ViewBinder(
+			R.layout.your_edit_text_item_layout,
+			EditViewModel.class,
+			(ViewBinder.Binder<EditViewModel>) (model, finder, payloads) -> {
+				/* your binding */
+			},
+			new EditViewStateProvider()
+	);
 }
 ```
 
 **Step 5:** Register your `ViewBinder`:
 ```java
-adapter.registerRenderer(new EditViewBinder());
+adapter.registerRenderer(getEditViewBinder());
 ```
