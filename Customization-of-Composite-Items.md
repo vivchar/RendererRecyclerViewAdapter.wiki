@@ -1,5 +1,4 @@
-## LayoutManager
-To change `LayoutManager` extend `CompositeViewBinder` and override the `createLayoutManager()` method:
+**LayoutManager:** To change `LayoutManager` extend `CompositeViewBinder` and override the `createLayoutManager()` method:
 ```java
 public class YourCompositeViewBinder extends CompositeViewBinder<YourCompositeModel> {
 	//...
@@ -10,8 +9,7 @@ public class YourCompositeViewBinder extends CompositeViewBinder<YourCompositeMo
 }
 ```
 
-## Adapter
-To set custom `RendererRecyclerViewAdapter` extend `CompositeViewBinder` and override `createAdapter()` method:
+**Adapter:** To set custom `RendererRecyclerViewAdapter` extend `CompositeViewBinder` and override `createAdapter()` method:
 ```java
 public class YourCompositeViewBinder extends CompositeViewBinder<YourCompositeModel> {
 	//...
@@ -22,8 +20,7 @@ public class YourCompositeViewBinder extends CompositeViewBinder<YourCompositeMo
 }
 ```
 
-## ItemDecoration
-To add any `ItemDecoration` extend `CompositeViewBinder` and override `createItemDecorations()` method:
+**ItemDecoration:** To add any `ItemDecoration` extend `CompositeViewBinder` and override `createItemDecorations()` method:
 ```java
 public class YourCompositeViewBinder extends CompositeViewBinder<YourCompositeModel> {
 	//...
