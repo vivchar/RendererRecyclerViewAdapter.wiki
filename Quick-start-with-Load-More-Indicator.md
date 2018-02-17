@@ -10,7 +10,7 @@ for example: https://stackoverflow.com/a/29893272/4894238
 ```java
 mRecyclerView.addOnScrollListener(new EndlessScrollListener() {
 	@Override
-	public void onLoadMore(final int page, final int totalItemsCount) {
+	public void onLoadMore(int page, int totalItemsCount) {
 		mRecyclerViewAdapter.showLoadMore();
 		//send request to a server
 	}
