@@ -23,7 +23,7 @@
 [Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/example/src/main/java/com/github/vivchar/example/pages/simple/PayloadFragment.java)
 
 # View States
-[Quick start]()
+[Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-ViewState)
 
 [Recommendations](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Recommendations-for-the-View-States)
 
