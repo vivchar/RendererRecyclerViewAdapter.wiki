@@ -1,17 +1,15 @@
-To add the LoadMore support:
-
-## 1. Register the LoadMoreViewRenderer in your adapter
-```
+**Step 1:** Register the LoadMoreViewRenderer in your adapter
+```java
     ...
     mRecyclerViewAdapter.registerRenderer(new LoadMoreViewRenderer(R.layout.your_load_more_layout, this));
     ...
 ```
 
-## 2. Create an EndlessScrollListener or use any other
+**Step 2:** Create an EndlessScrollListener or use any other
 for example: https://stackoverflow.com/a/29893272/4894238
 
-## 3. Add call of the showLoadMore method
-```
+**Step 3:** Add call of the showLoadMore method
+```java
    mRecyclerView.addOnScrollListener(new EndlessScrollListener() {
       @Override
       public void onLoadMore(final int page, final int totalItemsCount) {
@@ -20,9 +18,9 @@ for example: https://stackoverflow.com/a/29893272/4894238
       }
    });
 ```
-## 4. When a response will be received just call the setItems
+**Step 4:** When a response will be received just call the setItems
 The Load More Indicator will be hidden automatically
-```
+```java
     ...
     public void updateList(List<ItemModel> list) {
         mRecyclerViewAdapter.setItems(list);
@@ -31,7 +29,7 @@ The Load More Indicator will be hidden automatically
 ```
 
 If you need you can manually hide the Load More Indicator:
-```
+```java
     ...
     mRecyclerViewAdapter.hideLoadMore();
     ...
