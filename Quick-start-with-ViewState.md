@@ -25,6 +25,7 @@ public class EditViewState implements ViewState<ViewHolder> {
 	}
 }
 ```
+**Note:** if you use `CompositeViewBinder` then you should extend `CompositeViewState`
 
 **Step 3:** Create `ViewStateProvider` for your `ViewModel`:
 ```java
