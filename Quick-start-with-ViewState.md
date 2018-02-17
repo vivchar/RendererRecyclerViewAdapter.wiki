@@ -44,11 +44,11 @@ public class EditViewStateProvider implements ViewStateProvider<EditViewModel, V
 
 **Step 4:** Create `ViewBinder` for your `ViewModel`:
 ```java
-public ViewBinder getEditViewBinder() {
-	return new ViewBinder(
+private ViewBinder getYourViewBinder() {
+	return new ViewBinder<>(
 			R.layout.your_edit_text_item_layout,
 			EditViewModel.class,
-			(ViewBinder.Binder<EditViewModel>) (model, finder, payloads) -> {
+			(model, finder, payloads) -> {
 				/* your binding */
 			},
 			new EditViewStateProvider()
