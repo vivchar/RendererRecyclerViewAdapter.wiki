@@ -8,7 +8,7 @@ public class EditViewModel implements ViewModel {
 }
 ```
 
-**Step 2:** Create a `ViewState` for your `ViewModel`:
+**Step 2:** Create `ViewState` for your `ViewModel`:
 ```java
 public class EditViewState implements ViewState<ViewHolder> {
 
