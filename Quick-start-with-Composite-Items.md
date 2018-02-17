@@ -11,9 +11,9 @@
 **Step 2:** Add `ViewModel` interface to your `ChildItem` class
 ```java
 public class ChildItem implements ViewModel {
-    String getTitle() {...} //your method
-    int getTitleColor() {...} //your method
-    Bitmap getImage() {...} //your method
+    String getTitle() {...} /* your method */
+    int getTitleColor() {...} /* your method */
+    Bitmap getImage() {...} /* your method */
 }
 ```
 
@@ -46,8 +46,8 @@ private ViewRenderer getParentItemViewBinder() {
     return new CompositeViewBinder<>(
         R.layout.parent_item_layout,
         R.id.recycler_view,
-        DefaultCompositeViewModel.class //imported from library
-        //new ViewBinder.Binder(){...} //if you need bind something else
+        DefaultCompositeViewModel.class /* imported from library */
+        //new ViewBinder.Binder(){...} /* if you need bind something else */
     );
 }
 ```
