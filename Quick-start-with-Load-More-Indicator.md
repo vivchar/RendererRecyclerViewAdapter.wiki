@@ -18,6 +18,13 @@ for example: https://stackoverflow.com/a/29893272/4894238
       }
    });
 ```
+**Note:** If you need you can manually hide the Load More Indicator:
+```java
+    ...
+    mRecyclerViewAdapter.hideLoadMore();
+    ...
+```
+
 **Step 4:** When a response will be received just call the setItems
 The Load More Indicator will be hidden automatically
 ```java
@@ -25,12 +32,5 @@ The Load More Indicator will be hidden automatically
     public void updateList(List<ItemModel> list) {
         mRecyclerViewAdapter.setItems(list);
     }
-    ...
-```
-
-If you need you can manually hide the Load More Indicator:
-```java
-    ...
-    mRecyclerViewAdapter.hideLoadMore();
     ...
 ```
