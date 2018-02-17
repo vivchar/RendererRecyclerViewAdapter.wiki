@@ -10,6 +10,8 @@ public class EditViewModel implements ViewModel {
 
 **Step 2:** Create `ViewState` for your `ViewModel`:
 ```java
+import com.github.vivchar.rendererrecyclerviewadapter.ViewHolder;
+
 public class EditViewState implements ViewState<ViewHolder> {
 
 	private final String mEnteredText;
