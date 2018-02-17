@@ -1,5 +1,5 @@
-**Step 1:** Add the getID() method to your model:
-```
+**Step 1:** Add the `getID()` method to your model:
+```java
 public class EditViewModel implements ViewModel {
 
 	public int getID() {
@@ -8,8 +8,8 @@ public class EditViewModel implements ViewModel {
 }
 ```
 
-**Step 2:** Create a ViewState for your ItemType:
-```
+**Step 2:** Create a `ViewState` for your `ViewModel`:
+```java
 public class EditViewState implements ViewState<ViewHolder> {
 
 	private final String mEnteredText;
@@ -26,8 +26,8 @@ public class EditViewState implements ViewState<ViewHolder> {
 }
 ```
 
-**Step 3:** Create ViewStateProvider for your ViewModel:
-```
+**Step 3:** Create `ViewStateProvider` for your `ViewModel`:
+```java
 public class EditViewStateProvider implements ViewStateProvider<EditViewModel, ViewHolder> {
 	
 	@Override
@@ -42,8 +42,8 @@ public class EditViewStateProvider implements ViewStateProvider<EditViewModel, V
 }
 ```
 
-**Step 4:** Create ViewBinder for your ViewModel:
-```
+**Step 4:** Create `ViewBinder` for your `ViewModel`:
+```java
 public class EditViewBinder extends ViewBinder<EditViewModel> {
 
 	public EditViewBinder() {
@@ -66,7 +66,7 @@ public class EditViewBinder extends ViewBinder<EditViewModel> {
 }
 ```
 
-**Step 5:** Register your ViewBinder:
-```
+**Step 5:** Register your `ViewBinder`:
+```java
 adapter.registerRenderer(new EditViewBinder());
 ```
