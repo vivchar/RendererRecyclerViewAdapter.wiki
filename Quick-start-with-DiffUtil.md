@@ -1,10 +1,10 @@
-## 1. Enable the DiffUtil
+**Step 1:** Enable the DiffUtil
 
 ```
 mRendererRecyclerViewAdapter.enableDiffUtil();
 ```
 
-## 2. Override Equals and HashCode methods in all your models
+**Step 2:** Override Equals and HashCode methods in all your models
 ```
 public class SimpleModel implements ItemModel {
         ...
@@ -18,7 +18,7 @@ public class SimpleModel implements ItemModel {
 	}
 }
 ```
-## 3. Just call the setItems method
+**Step 3:** Just call the setItems method
 ```
 mRendererRecyclerViewAdapter.setItems(yourModelList);
 ```
