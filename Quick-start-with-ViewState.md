@@ -40,7 +40,7 @@ public class EditViewStateProvider implements ViewStateProvider<EditViewModel, V
 
 	@Override
 	public int createViewStateID(@NonNull final EditViewModel model) {
-		return model.getID(); /* using the ID of ViewModel as a ID of ViewState */
+		return model.getID(); /* using the ID of ViewModel as an ID of ViewState */
 	}
 }
 ```
