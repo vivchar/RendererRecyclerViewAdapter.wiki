@@ -1,12 +1,12 @@
-## 1. Create the BaseItemModel interface:
-```
+**Step 1:** Create the BaseItemModel interface
+```java
 public interface BaseItemModel extends ItemModel {
-        int getID();
+	int getID();
         boolean equals(Object o);
 }
 ```
-## 2. Replace the interface for all your models:
-```
+**Step 2:** Replace the interface for all your models
+```java
 public class SimpleModel implements BaseItemModel {
 
         ...
@@ -22,8 +22,8 @@ public class SimpleModel implements BaseItemModel {
         }
 }
 ```
-## 3. Implement the DiffCallback class:
-```
+**Step 3:** Implement the DiffCallback class
+```java
 public class MyDiffCallback extends DiffCallback<BaseItemModel>() {
         
         @Override
@@ -37,7 +37,7 @@ public class MyDiffCallback extends DiffCallback<BaseItemModel>() {
         }
 }
 ```
-## 4. Add the second argument to the setItems method
+**Step 4:** Add the second argument to the setItems method
 ```
 mRecyclerViewAdapter.setDiffCallback(new MyDiffCallback());
 ```
