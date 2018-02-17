@@ -1,11 +1,11 @@
 **Step 1:** Add `ViewModel` interface to your model class
 ```java
 public class YourModel implements ViewModel {
-	String getTitle() {...} //your method
-	int getTitleColor() {...} //your method
-	Bitmap getImage() {...} //your method
-	boolean isImageVisible() {...} //your method
-	boolean isChecked() {...} //your method
+	String getTitle() {...} /* your method */
+	int getTitleColor() {...} /* your method */
+	Bitmap getImage() {...} /* your method */
+	boolean isImageVisible() {...} /* your method */
+	boolean isChecked() {...} /* your method */
 }
 ```
 
@@ -24,8 +24,8 @@ public class YourModel implements ViewModel {
 ```java
 private ViewRenderer getYourViewBinder() {
 	return new ViewBinder<>(
-		R.layout.you_model_layout, //your item layout
-		YourModel.class, //your model class
+		R.layout.you_model_layout, /* your item layout */
+		YourModel.class, /* your model class */
 		(model, finder, payloads) -> finder
 			.setText(R.id.title, model.getTitle())
 			.setTextColor(R.id.text, model.getTitleColor())
