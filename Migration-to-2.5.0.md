@@ -1,4 +1,4 @@
-Thanks [@TheJuki](https://github.com/TheJuki) for it!
+Thank you [@TheJuki](https://github.com/TheJuki) for it!
 
 ### NOTE: Version 1 refers to 1.4.1 and Version 2 refers to 2.5.0.
 
