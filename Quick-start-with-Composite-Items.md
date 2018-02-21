@@ -71,7 +71,7 @@ private List<DefaultCompositeViewModel> getParentItems() {
 
 **Step 7:** Initialize `RendererRecyclerViewAdapter` and register your renderer
 ```java
-RendererRecyclerViewAdapter adapter = new RendererRecyclerViewAdapter(getContext());
+RendererRecyclerViewAdapter adapter = new RendererRecyclerViewAdapter();
 adapter.registerRenderer(getParentItemViewBinder().registerRenderer(getChildItemViewBinder));
 adapter.setItems(getParentItems());
 ```
