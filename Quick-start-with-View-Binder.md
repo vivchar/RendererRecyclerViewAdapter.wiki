@@ -40,6 +40,6 @@ private ViewRenderer getYourViewBinder() {
 
 **Step 4:** Initialize `RendererRecyclerViewAdapter` and register your `ViewBinder`
 ```java
-mRecyclerViewAdapter = new RendererRecyclerViewAdapter(getContext());
+mRecyclerViewAdapter = new RendererRecyclerViewAdapter();
 mRecyclerViewAdapter.registerRenderer(getYourViewBinder());
 ```
