@@ -16,7 +16,7 @@ public class SomeActivity extends AppCompatActivity {
 	}
 }
 ```
-## 2. Create a [ViewBinder](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Simple-Items) or a [CompositeViewBinder](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Composite-Items)
+## 2. Create a [ViewBinder](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-View-Binder) or a [CompositeViewBinder](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Composite-Items)
 
 ## 3. Register your ViewRenderer
 ```
