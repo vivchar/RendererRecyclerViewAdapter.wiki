@@ -18,7 +18,7 @@ public class SomeActivity extends AppCompatActivity {
 ```
 ## 2. Create a [ViewBinder](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-View-Binder) or a [CompositeViewBinder](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Composite-Items)
 
-## 3. Register your ViewRenderer
+## 3. Register your ViewBinder
 ```
 public class SomeActivity extends AppCompatActivity {
 
@@ -26,7 +26,7 @@ public class SomeActivity extends AppCompatActivity {
 	protected void onCreate(Bundle savedInstanceState) {
                 ...
 
-		mRecyclerViewAdapter.registerRenderer(new AnyViewRenderer());
+		mRecyclerViewAdapter.registerRenderer(new AnyViewBinder());
 
                 ...
 	}
