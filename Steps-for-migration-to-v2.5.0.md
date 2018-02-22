@@ -19,11 +19,11 @@ public class YourModel
 
 **Step 2:** Replace the first argument in your view renderers, and remove `Context` argument
 ```diff
-public class YourViewRenderer extends ViewRenderer<YourViewModel, YoutViewHolder> {
+public class YourViewRenderer extends ViewRenderer<YourViewModel, YourViewHolder> {
 
--	public StartStreamButtonViewRenderer(Context context) {
+-	public YourViewRenderer(Context context) {
 -		super(YourViewModel.TYPE, context);
-+	public StartStreamButtonViewRenderer() {
++	public YourViewRenderer() {
 +		super(YourViewModel.class);
 	}
 
