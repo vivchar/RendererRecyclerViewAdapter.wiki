@@ -79,3 +79,5 @@ public class YourViewBinder extends ViewBinder<YourViewModel> {
 	}
 }
 ```
+
+**Possible issue: ** [Renderer for model type](https://github.com/vivchar/RendererRecyclerViewAdapter/issues/8)
