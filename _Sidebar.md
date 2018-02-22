@@ -37,6 +37,5 @@
 [Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/example/src/main/java/com/github/vivchar/example/pages/simple/LoadMoreFragment.java)
 
 # Migrations
-[v2.5.0](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Migration-to-2.5.0)
-
-[by steps to v2.5.0](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Steps-for-migration-to-2.5.0)
+[Migration to v2.5.0](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Steps-for-migration-to-2.5.0)
+[Migration to v2.5.0 by theJuki](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Migration-to-2.5.0)
