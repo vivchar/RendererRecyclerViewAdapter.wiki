@@ -57,3 +57,25 @@ public class YourViewHolder
 ```
 
 **Step 5:** Start using the ViewBinder instead of ViewRender
+```java
+public class YourViewBinder extends ViewBinder<YourViewModel> {
+	public YourViewBinder() {
+		super(
+				R.layout.your_model_layout, //your item layout
+				YourViewModel.class, //your model class
+				(model, finder, payloads) -> finder
+						.setText(R.id.title, model.getTitle())
+						.setTextColor(R.id.text, model.getTitleColor())
+						.setImageBitmap(R.id.image, model.getImage())
+						.setVisible(R.id.image, model.isImageVisible())
+						.setOnClickListener(R.id.button, new OnClickListener() {
+							//...
+						})
+						.setChecked(R.id.check, model.isChecked())
+						.find(R.id.custom, new ViewProvider<CustomView>() {
+							//...
+						})
+		);
+	}
+}
+```
