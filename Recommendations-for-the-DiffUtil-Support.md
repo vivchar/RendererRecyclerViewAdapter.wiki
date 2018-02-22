@@ -1,43 +1,47 @@
-**Step 1:** Create the BaseItemModel interface
+**Step 1:** Create the BaseViewModel interface
 ```java
-public interface BaseItemModel extends ItemModel {
+public interface BaseViewModel extends ViewModel {
 	int getID();
-        boolean equals(Object o);
 }
 ```
 **Step 2:** Replace the interface for all your models
 ```java
-public class SimpleModel implements BaseItemModel {
+public class YourViewModel implements BaseViewModel {
 
-        ...
-
-        @Override
-        public int getID() {
-                ...
-        }
+        /* your code */
 
         @Override
-        public boolean equals(Object o) {
-                ...
-        }
+        public int getID() { /* your code */ }
 }
 ```
-**Step 3:** Implement the DiffCallback class
+**Step 3:** Override `equals` and `hashCode` methods
 ```java
-public class MyDiffCallback extends DiffCallback<BaseItemModel>() {
+public class YourViewModel implements BaseViewModel {
+
+        /* your code */
+
+        @Override
+        public int getID() { /* your code */ }
+
+        @Override
+        public boolean equals(Object object) { /* your implementation */ }
+
+        @Override
+        public int hashCode() { /* your implementation */ }
+}
+```
+
+**Step 4:** Implement your `DiffCallback` class and override the `areItemsTheSame` method
+```java
+public class YourDiffCallback extends DefaultDiffCallback<BaseItemModel>() {
         
         @Override
         public boolean areItemsTheSame(BaseItemModel oldItem, BaseItemModel newItem) {
                 return oldItem.getID() == newItem.getID();
         }
-
-        @Override
-        public boolean areContentsTheSame(BaseItemModel oldItem, BaseItemModel newItem) {
-                return oldItem.equals(newItem);
-        }
 }
 ```
-**Step 4:** Add the second argument to the setItems method
+**Step 4:** Set your `DiffCallback` to adapter
 ```
-mRecyclerViewAdapter.setDiffCallback(new MyDiffCallback());
+adapter.setDiffCallback(new YourDiffCallback());
 ```
