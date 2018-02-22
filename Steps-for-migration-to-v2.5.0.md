@@ -55,3 +55,5 @@ public class YourViewHolder
 	/* other methods */
 }
 ```
+
+**Step 5:** Start using the ViewBinder instead of ViewRender
