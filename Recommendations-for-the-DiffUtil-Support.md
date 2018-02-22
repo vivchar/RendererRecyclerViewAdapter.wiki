@@ -1,6 +1,7 @@
 **Step 1:** Create the BaseViewModel interface
 ```java
 public interface BaseViewModel extends ViewModel {
+
 	int getID();
 }
 ```
