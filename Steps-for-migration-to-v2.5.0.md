@@ -1,4 +1,4 @@
-**Step 1:** Replace ItemMode to ViewModel in your models
+**Step 1:** Replace `ItemModel` to `ViewModel` in your models
 ```diff
 -import com.github.vivchar.rendererrecyclerviewadapter.ItemModel;
 +import com.github.vivchar.rendererrecyclerviewadapter.ViewModel;
@@ -17,7 +17,7 @@ public class YourModel
 }
 ```
 
-**Step 2:** Replace the first argument in your ViewRenderers, and remove the Context argument
+**Step 2:** Replace the first argument in your view renderers, and remove `Context` argument
 ```diff
 public class YourViewRenderer extends ViewRenderer<YourViewModel, YoutViewHolder> {
 
@@ -31,7 +31,7 @@ public class YourViewRenderer extends ViewRenderer<YourViewModel, YoutViewHolder
 }
 ```
 
-**Step 3:** Reimport of your DiffCallback
+**Step 3:** Change `DiffCallback` import in your diff-util implementation
 ```diff
 -import com.github.vivchar.rendererrecyclerviewadapter.RendererRecyclerViewAdapter;
 +import com.github.vivchar.rendererrecyclerviewadapter.DiffCallback;
@@ -44,7 +44,7 @@ public class YourDiffCallback
 }
 ```
 
-**Step 4:** Change the ViewHolder import of your ViewHolders
+**Step 4:** Change `ViewHolder` import in your view holders
 ```diff
 +import com.github.vivchar.rendererrecyclerviewadapter.ViewHolder;
 
@@ -56,7 +56,7 @@ public class YourViewHolder
 }
 ```
 
-**Step 5:** Start using ViewBinder instead of ViewRender
+**Step 5:** Start using `ViewBinder` instead of `ViewRender`
 ```java
 public class YourViewBinder extends ViewBinder<YourViewModel> {
 	public YourViewBinder() {
