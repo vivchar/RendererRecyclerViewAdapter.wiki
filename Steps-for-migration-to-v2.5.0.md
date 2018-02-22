@@ -56,7 +56,7 @@ public class YourViewHolder
 }
 ```
 
-**Step 5:** Start using the ViewBinder instead of ViewRender
+**Step 5:** Start using ViewBinder instead of ViewRender
 ```java
 public class YourViewBinder extends ViewBinder<YourViewModel> {
 	public YourViewBinder() {
