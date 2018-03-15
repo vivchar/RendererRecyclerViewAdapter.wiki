@@ -50,4 +50,4 @@
 
 [Use Glide](https://github.com/vivchar/RendererRecyclerViewAdapter/issues/11)
 
-[more...](https://github.com/vivchar/RendererRecyclerViewAdapter/issues?q=label%3A%22How+To%22+is%3Aclosed)
+[[more...]](https://github.com/vivchar/RendererRecyclerViewAdapter/issues?q=label%3A%22How+To%22+is%3Aclosed)
