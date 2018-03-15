@@ -45,7 +45,11 @@
 
 # How To
 [Add sticky sections](https://github.com/vivchar/RendererRecyclerViewAdapter/issues/14)
+
 [Get position](https://github.com/vivchar/RendererRecyclerViewAdapter/issues/12)
+
 [Use Glide](https://github.com/vivchar/RendererRecyclerViewAdapter/issues/11)
+
 [Filter items](https://github.com/vivchar/RendererRecyclerViewAdapter/issues/13)
+
 [Use one ViewRenderer](https://github.com/vivchar/RendererRecyclerViewAdapter/issues/8)
