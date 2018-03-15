@@ -50,6 +50,4 @@
 
 [Use Glide](https://github.com/vivchar/RendererRecyclerViewAdapter/issues/11)
 
-[Filter items](https://github.com/vivchar/RendererRecyclerViewAdapter/issues/13)
-
-[Use one ViewRenderer](https://github.com/vivchar/RendererRecyclerViewAdapter/issues/8)
+[more...](https://github.com/vivchar/RendererRecyclerViewAdapter/issues?q=label%3A%22How+To%22+is%3Aclosed)
