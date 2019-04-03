@@ -34,6 +34,7 @@
 # View Pool
 
 [Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-ViewPool)
+
 [Example](https://proandroiddev.com/optimizing-nested-recyclerview-a9b7830a4ba7)
 
 # Load More Indicator
