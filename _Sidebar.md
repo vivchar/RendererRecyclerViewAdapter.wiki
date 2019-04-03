@@ -31,7 +31,7 @@
 
 [Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/example/src/main/java/com/github/vivchar/example/pages/simple/ViewStateFragment.java)
 
-# View Pool [BETA v2.8.0]
+# View Pool [BETA]
 
 [Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-ViewPool)
 
