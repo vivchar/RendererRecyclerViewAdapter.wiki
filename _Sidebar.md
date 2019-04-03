@@ -31,6 +31,10 @@
 
 [Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/example/src/main/java/com/github/vivchar/example/pages/simple/ViewStateFragment.java)
 
+# View Pool
+
+[Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-ViewPool)
+
 # Load More Indicator
 [Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Load-More-Indicator)
 
