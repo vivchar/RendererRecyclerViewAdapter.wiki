@@ -13,7 +13,7 @@
 -		final ViewModel newItem = mNewItems.get(newItemPosition);
 -		final ViewModel oldItem = mOldItems.get(oldItemPosition);
 -
-+	public Object getChangePayload(@NonNull final ViewModel oldItem, @NonNull final ViewModel newItem) {
++	public Object getChangePayload(ViewModel oldItem, ViewModel newItem) {
 		//your code
 -		return super.getChangePayload(oldItemPosition, newItemPosition);
 +		return super.getChangePayload(oldItem, newItem);
