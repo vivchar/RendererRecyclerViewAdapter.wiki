@@ -1,4 +1,4 @@
-**Step 1:** If you use protected methods of `DiffCallback`, please replace `DiffCallback` to `DefaultDiffCallback`
+**Step 1:** Replace `DiffCallback` to `DefaultDiffCallback`
 ```diff
  public class YourDiffCallback
 -		extends DiffCallback<ViewModel> {
