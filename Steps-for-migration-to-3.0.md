@@ -47,11 +47,17 @@ FYI: old deprecated `ViewRender` was removed, but `ViewBinder` was renamed to `V
 **Step 6:** If you use `ViewState` you should implement new interface
 
 ```diff
--public interface ViewState <VH extends RecyclerView.ViewHolder> {
--	void restore(@NonNull VH holder);
-+public interface ViewState<VH extends RecyclerView.ViewHolder> {
+public interface ViewState<VH extends RecyclerView.ViewHolder> {
 +    void clear(@NonNull VH holder);
 +    void save(@NonNull VH holder);
-+    void restore(@NonNull VH holder);
+     void restore(@NonNull VH holder);
+} 
+```
+
+```diff
+public interface ViewStateProvider<M extends ViewModel, VH extends ViewHolder> {
+-    ViewState createViewState(@NonNull VH holder);
++    ViewState createViewState();
+     int createViewStateID(@NonNull M model);
 } 
 ```
