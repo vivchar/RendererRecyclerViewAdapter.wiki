@@ -1,3 +1,5 @@
+**NOTE:** start from v3.0.0 `ViewBinder` was renamed to `ViewRenderer`, `CompositeViewBinder` to `CompositeViewRenderer`
+
 **Step 1:** Create your `child_item_layout.xml`
 ```xml
 <LinearLayout ... >
