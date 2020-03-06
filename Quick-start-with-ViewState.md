@@ -1,3 +1,6 @@
+**NOTE:** start from v3.0.0 `ViewBinder` was renamed to `ViewRenderer`, `CompositeViewBinder` to `CompositeViewRenderer`
+`ViewState` and `ViewStateProvider` have new interfaces
+
 **Step 1:** Add `getID()` method to your model:
 ```java
 public class EditViewModel implements ViewModel {
