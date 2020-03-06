@@ -20,3 +20,10 @@
 	}
 }
 ```
+
+**Step 2:** If you override `createCompositeViewHolder` method, replace to `createViewHolder`
+```diff
+-	protected CompositeViewHolder<VF> createCompositeViewHolder(@NonNull final ViewGroup parent) {
++	public CompositeViewHolder<VF> createViewHolder(@NonNull final ViewGroup parent) {
+	}
+``
