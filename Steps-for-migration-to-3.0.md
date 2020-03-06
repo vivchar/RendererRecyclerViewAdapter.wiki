@@ -28,8 +28,9 @@
 	}
 ```
 
-**Step 4:** Replace `ViewBinder` to `ViewRenderer`
-FYI: old deprecated `ViewRender` was removed, but `ViewBinder` was renamed to `ViewRender`
+**Step 4:** Migrate to `ViewBinder`, old deprecated `ViewRenderer` was removed, please also note that `ViewBinder` was renamed to `ViewRender`, so you should migrate from old deprecated `ViewRenderer` to new `ViewRenderer`
+
+Here is the doc [How to use new ViewRenderer](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-View-Binder)
 
 ```diff
 -	mRecyclerViewAdapter.registerRenderer(new ViewBinder<>(
