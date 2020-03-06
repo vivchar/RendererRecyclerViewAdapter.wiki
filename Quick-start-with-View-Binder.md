@@ -1,3 +1,5 @@
+**NOTE:** start from v3.0.0 `ViewBinder` was renamed to `ViewRenderer`
+
 **Step 1:** Add `ViewModel` interface to your model class
 ```java
 public class YourModel implements ViewModel {
