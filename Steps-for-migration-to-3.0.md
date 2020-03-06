@@ -23,7 +23,35 @@
 
 **Step 2:** If you override `createCompositeViewHolder` method, replace to `createViewHolder`
 ```diff
--	protected CompositeViewHolder<VF> createCompositeViewHolder(@NonNull final ViewGroup parent) {
-+	public CompositeViewHolder<VF> createViewHolder(@NonNull final ViewGroup parent) {
+-	protected CompositeViewHolder<VF> createCompositeViewHolder(ViewGroup parent) {
++	public CompositeViewHolder<VF> createViewHolder(ViewGroup parent) {
 	}
+```
+
+**Step 4:** Replace `ViewBinder` to `ViewRenderer`
+FYI: old deprecated `ViewRender` was removed, but `ViewBinder` was renamed to `ViewRender`
+
+```diff
+-	mRecyclerViewAdapter.registerRenderer(new ViewBinder<>(
++	mRecyclerViewAdapter.registerRenderer(new ViewRenderer<>(
 ``
+
+**Step 5:** Rework deprecated `ViewRenderer` to new `ViewRender` (ViewBinder)
+FYI: old deprecated `ViewRender` was removed, but `ViewBinder` was renamed to `ViewRender`
+
+```diff
+-	mRecyclerViewAdapter.registerRenderer(new ViewBinder<>(
++	mRecyclerViewAdapter.registerRenderer(new ViewRenderer<>(
+```
+
+**Step 6:** If you use `ViewState` you should implement new interface
+
+```diff
+-public interface ViewState <VH extends RecyclerView.ViewHolder> {
+-	void restore(@NonNull VH holder);
++public interface ViewState<VH extends RecyclerView.ViewHolder> {
++    void clear(@NonNull VH holder);
++    void save(@NonNull VH holder);
++    void restore(@NonNull VH holder);
+} 
+```
