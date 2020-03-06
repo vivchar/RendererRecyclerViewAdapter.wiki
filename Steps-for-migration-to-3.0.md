@@ -37,6 +37,7 @@ FYI: old deprecated `ViewRender` was removed, but `ViewBinder` was renamed to `V
 ``
 
 **Step 5:** Rework deprecated `ViewRenderer` to new `ViewRender` (ViewBinder)
+
 FYI: old deprecated `ViewRender` was removed, but `ViewBinder` was renamed to `ViewRender`
 
 ```diff
