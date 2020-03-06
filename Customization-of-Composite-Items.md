@@ -1,3 +1,5 @@
+**NOTE:** start from v3.0.0 `ViewBinder` was renamed to `ViewRenderer`, `CompositeViewBinder` to `CompositeViewRenderer`
+
 **LayoutManager.** To change `LayoutManager` extend `CompositeViewBinder` and override the `createLayoutManager()` method:
 ```java
 public class YourCompositeViewBinder extends CompositeViewBinder<YourCompositeModel> {
