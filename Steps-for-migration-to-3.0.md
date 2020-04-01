@@ -3,7 +3,7 @@
 **Step 1:** Before updating to v3.0.0 - Remove any using context
 ```diff
 -new RendererRecyclerViewAdapter(getContext())
-+new RendererRecyclerViewAdapter(getContext())
++new RendererRecyclerViewAdapter()
 ```
 
 **Step 2:** Update version of RendererRecyclerViewAdapter to v3.0.0
