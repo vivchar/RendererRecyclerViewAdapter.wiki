@@ -1,7 +1,7 @@
 **Step 1:** Before updating to v3.0.0 - Migrate from deprecated `ViewRenderer` to `ViewBinder`
 
 **Step 1:** Before updating to v3.0.0 - Remove any using context
-```java
+```diff
 -new RendererRecyclerViewAdapter(getContext())
 +new RendererRecyclerViewAdapter(getContext())
 ```
