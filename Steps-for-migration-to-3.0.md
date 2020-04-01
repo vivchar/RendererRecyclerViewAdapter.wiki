@@ -2,7 +2,11 @@
 
 **Step 1:** Update version of RendererRecyclerViewAdapter to v3.0.0
 
-**Step 2:** Rename `ViewBinder` to `ViewRenderer`
+**Step 2:** Replace `ViewBinder` name to `ViewRenderer` name, add Generic types where it is need
+```diff
+-ViewBinder<>
++ViewRenderer<YourModel, ViewFinder>
+```
 
 **Step 3:** Fix imports
 ```diff
@@ -16,10 +20,7 @@
 ```
 
 **Step 4:** Add second generic type where it is need
-```diff
--ViewRenderer<YourModel>
-+ViewRenderer<YourModel, ViewFinder>
-```
+
 
 ===TODO
 
