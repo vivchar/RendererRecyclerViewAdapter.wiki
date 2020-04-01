@@ -9,9 +9,18 @@
 -import com.github.vivchar.rendererrecyclerviewadapter.binder.ViewBinder
 -import com.github.vivchar.rendererrecyclerviewadapter.binder.ViewFinder
 -import com.github.vivchar.rendererrecyclerviewadapter.binder.ViewFinderFactory
+-import com.github.vivchar.rendererrecyclerviewadapter.binder.ViewProvider;
 +import com.github.vivchar.rendererrecyclerviewadapter.ViewFinder
 +import com.github.vivchar.rendererrecyclerviewadapter.ViewFinderFactory
++import com.github.vivchar.rendererrecyclerviewadapter.ViewProvider;
 ```
+
+**Step 4:** Add second generic type where it is need
+```diff
+-ViewRenderer<YourModel>
++ViewRenderer<YourModel, ViewFinder>
+```
+
 ===TODO
 
 **Step 1:** Replace `DiffCallback` to `DefaultDiffCallback`
