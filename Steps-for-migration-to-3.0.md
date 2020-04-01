@@ -1,14 +1,20 @@
-**Step 0:** Before updating to v3.0.0 - Migrate from deprecated `ViewRenderer` to `ViewBinder`
+**Step 1:** Before updating to v3.0.0 - Migrate from deprecated `ViewRenderer` to `ViewBinder`
 
-**Step 1:** Update version of RendererRecyclerViewAdapter to v3.0.0
+**Step 1:** Before updating to v3.0.0 - Remove any using context
+```java
+-new RendererRecyclerViewAdapter(getContext())
++new RendererRecyclerViewAdapter(getContext())
+```
 
-**Step 2:** Replace `ViewBinder` name to `ViewRenderer` name, add Generic types where it is need
+**Step 2:** Update version of RendererRecyclerViewAdapter to v3.0.0
+
+**Step 3:** Replace `ViewBinder` name to `ViewRenderer` name, add Generic types where it is need
 ```diff
 -ViewBinder<>
 +ViewRenderer<YourModel, ViewFinder>
 ```
 
-**Step 3:** Fix imports
+**Step 4:** Fix imports
 ```diff
 -import com.github.vivchar.rendererrecyclerviewadapter.binder.ViewBinder
 -import com.github.vivchar.rendererrecyclerviewadapter.binder.ViewFinder
@@ -19,7 +25,7 @@
 +import com.github.vivchar.rendererrecyclerviewadapter.ViewProvider;
 ```
 
-**Step 4:** Add second generic type where it is need
+**Step 5:** Add second generic type where it is need
 
 
 ===TODO
