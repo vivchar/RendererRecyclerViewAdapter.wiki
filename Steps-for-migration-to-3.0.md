@@ -1,3 +1,19 @@
+**Step 0:** Before updating to v3.0.0 - Migrate from deprecated `ViewRenderer` to `ViewBinder`
+
+**Step 1:** Update version of RendererRecyclerViewAdapter to v3.0.0
+
+**Step 2:** Rename `ViewBinder` to `ViewRenderer`
+
+**Step 3:** Fix imports
+```diff
+-import com.github.vivchar.rendererrecyclerviewadapter.binder.ViewBinder
+-import com.github.vivchar.rendererrecyclerviewadapter.binder.ViewFinder
+-import com.github.vivchar.rendererrecyclerviewadapter.binder.ViewFinderFactory
++import com.github.vivchar.rendererrecyclerviewadapter.ViewFinder
++import com.github.vivchar.rendererrecyclerviewadapter.ViewFinderFactory
+```
+===TODO
+
 **Step 1:** Replace `DiffCallback` to `DefaultDiffCallback`
 ```diff
  public class YourDiffCallback
