@@ -58,4 +58,6 @@
 
 [Use Glide](https://github.com/vivchar/RendererRecyclerViewAdapter/issues/11)
 
+[Use CustomViewFinder](https://github.com/vivchar/RendererRecyclerViewAdapter/issues/38)
+
 [[more...]](https://github.com/vivchar/RendererRecyclerViewAdapter/issues?utf8=%E2%9C%93&q=label%3A%22How+To%22)
