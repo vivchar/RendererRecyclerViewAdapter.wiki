@@ -15,11 +15,17 @@ public class EditViewModel implements ViewModel {
 ```java
 import com.github.vivchar.rendererrecyclerviewadapter.ViewHolder;
 
-public class EditViewState implements ViewState<ViewHolder> {
+public class EditViewState implements ViewState<ViewHolder>, Serializable {
 
 	private final String mEnteredText;
 
-	public EditViewState(ViewHolder holder) {
+	@Override
+	public void clear(@NonNull final ViewHolder holder) {
+		holder.getViewFinder().setText(R.id.your_edit_text, "");
+	}
+
+	@Override
+	public void save(@NonNull final ViewHolder holder) {
 		EditText editText = holder.getViewFinder().find(R.id.your_edit_text);
 		mEnteredText = editText.getText().toString();
 	}
@@ -37,8 +43,8 @@ public class EditViewState implements ViewState<ViewHolder> {
 public class EditViewStateProvider implements ViewStateProvider<EditViewModel, ViewHolder> {
 	
 	@Override
-	public ViewState createViewState(@NonNull final ViewHolder holder) {
-		return new EditViewState(holder);
+	public ViewState createViewState() {
+		return new EditViewState();
 	}
 
 	@Override
@@ -48,10 +54,10 @@ public class EditViewStateProvider implements ViewStateProvider<EditViewModel, V
 }
 ```
 
-**Step 4:** Create `ViewBinder` for your `ViewModel`:
+**Step 4:** Create `ViewRenderer` for your `ViewModel`:
 ```java
-private ViewBinder getYourViewBinder() {
-	return new ViewBinder<>(
+private ViewRenderer getYourViewRenderer() {
+	return new ViewRenderer<>(
 			R.layout.your_edit_text_item_layout,
 			EditViewModel.class,
 			(model, finder, payloads) -> {
@@ -62,7 +68,7 @@ private ViewBinder getYourViewBinder() {
 }
 ```
 
-**Step 5:** Register your `ViewBinder`:
+**Step 5:** Register your `ViewRenderer`:
 ```java
-adapter.registerRenderer(getEditViewBinder());
+adapter.registerRenderer(getEditViewRenderer());
 ```
