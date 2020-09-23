@@ -1,5 +1,6 @@
 **NOTE:** start from v3.0.0 `ViewBinder` was renamed to `ViewRenderer`, `CompositeViewBinder` to `CompositeViewRenderer`
 `ViewState` and `ViewStateProvider` have new interfaces
+**NOTE:** don't use `ViewState` if you can save a value in your `ViewModel`, `ViewState` should be used for some edge cases like these: save scroll positions, save some edit text values while scroll etc.
 
 **Step 1:** Add `getID()` method to your model:
 ```java
