@@ -17,7 +17,7 @@
 
 [Recommendations](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Recommendations-for-the-DiffUtil-Support)
 
-[Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/example/src/main/java/com/github/vivchar/example/pages/simple/DiffUtilFragment.java)
+[Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/example/src/main/java/com/github/vivchar/example/pages/simple/DiffUtilFragment.kt)
 
 # Payloads
 [Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Payloads)
