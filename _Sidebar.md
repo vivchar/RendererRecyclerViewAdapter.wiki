@@ -19,6 +19,8 @@
 
 [Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/example/src/main/java/com/github/vivchar/example/pages/simple/DiffUtilFragment.kt)
 
+[Nested Example](https://github.com/vivchar/RendererRecyclerViewAdapter/blob/master/example/src/main/java/com/github/vivchar/example/pages/github/items/RecyclerViewRenderer.kt#L19)
+
 # Payloads
 [Quick start](https://github.com/vivchar/RendererRecyclerViewAdapter/wiki/Quick-start-with-Payloads)
 
